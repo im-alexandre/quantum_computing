@@ -3,8 +3,8 @@ name = "quantum-computing"
 version = "0.1.0"
 requires-python = ">=3.14"
 dependencies = [
-    "load-dotenv>=0.1.0",
-    "qiskit-aer>=0.18.4",
-    "qiskit-ibm-runtime>=0.52.1",
-    "qskit[visualization]>=0.0.1",
+  "load-dotenv>=0.1",
+  "qiskit-aer-gpu",
+  "qiskit-ibm-runtime>=0.52.1",
+  "qskit[visualization]>=0.0.1",
 ]
